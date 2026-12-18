@@ -121,3 +121,11 @@ public class Main extends JavaPlugin {
     }
 }
 ```
+
+
+## Paper 1.21.1 port (Lakuna-2901 fork, 1.2.1-lakuna.1)
+
+Ported to Paper 1.21.1 / Java 21 (api-version "1.21"). HikariCP updated to
+5.1.0. JBukkitLib 1.8.0 (Apache-2.0, same author) is still fetched from the
+author's Maven repository and shaded/relocated as upstream. No Java code
+changes were needed. License (Apache-2.0) unchanged, bundled in the jar.

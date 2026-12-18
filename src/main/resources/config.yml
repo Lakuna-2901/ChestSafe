@@ -1,7 +1,7 @@
 # Use actionbar message.
 actionBar: true
 # Check new version.
-versionCheck: true
+versionCheck: false # Port: upstream version comparison misreports the -lakuna version; disabled by default
 # Destroy the hopper when transferring to a protected block.
 # This reduces the occurrence of events and reduces the load.
 # Warning: If you want to change default.flag.hopper from true to false, change this setting to false as well.
